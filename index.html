@@ -14,58 +14,58 @@
       align-items: flex-start; overflow: hidden; background-color: #EBEBEB;
     }
     #stage {
-      width: 390px; height: 780px; flex: 0 0 auto; display: flex; flex-direction: column;
+      width: 320px; height: 600px; flex: 0 0 auto; display: flex; flex-direction: column;
       background-color: #EBEBEB; transform-origin: top center;
     }
     .header-bar {
-      background-color: #005082; min-height: 62px; display: flex;
-      justify-content: center; align-items: center; padding: 10px 16px;
+      background-color: #005082; min-height: 54px; display: flex;
+      justify-content: center; align-items: center; padding: 8px 14px;
     }
-    .header-logo img { height: 32px; width: auto; }
+    .header-logo img { height: 27px; width: auto; }
     .content-container {
       flex: 1; display: flex; justify-content: center; align-items: flex-start;
-      margin-top: -14px; padding: 0 14px 18px;
+      margin-top: -12px; padding: 0 12px 14px;
     }
     .card-form {
-      background-color: #FFFFFF; width: 100%; padding: 22px 18px 20px;
-      border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      background-color: #FFFFFF; width: 100%; padding: 18px 15px 16px;
+      border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.12);
     }
-    .welcome-title { color: #00A8E8; font-size: 21px; font-weight: 300; margin-bottom: 16px; text-align: center; }
+    .welcome-title { color: #00A8E8; font-size: 18px; font-weight: 300; margin-bottom: 13px; text-align: center; }
     form { display: flex; flex-direction: column; }
-    .form-group { margin-bottom: 13px; }
-    .input-wrapper { display: flex; align-items: center; gap: 10px; }
+    .form-group { margin-bottom: 11px; }
+    .input-wrapper { display: flex; align-items: center; gap: 9px; }
     .input-wrapper .icon-left {
-      color: #005082; font-size: 17px; width: 20px; flex-shrink: 0; text-align: center;
-      display: flex; align-items: center; justify-content: center;
+      color: #005082; font-size: 15px; width: 18px; flex-shrink: 0;
+      text-align: center; display: flex; align-items: center; justify-content: center;
     }
     .input-inner-container { position: relative; flex: 1; display: flex; align-items: center; }
     .orange-stripe {
-      position: absolute; left: 9px; top: 22%; bottom: 22%; width: 3px;
+      position: absolute; left: 8px; top: 24%; bottom: 24%; width: 3px;
       background-color: #FF8C00; border-radius: 2px; z-index: 2;
     }
     .input-inner-container input {
-      width: 100%; padding: 11px 12px 11px 22px; border: 1px solid #CCCCCC;
-      border-radius: 6px; font-size: 16px; outline: none;
+      width: 100%; padding: 10px 10px 10px 20px; border: 1px solid #CCCCCC;
+      border-radius: 6px; font-size: 15px; outline: none;
       transition: border-color 0.2s, background-color 0.2s;
     }
     .input-inner-container input:focus { border-color: #005082; }
     .input-inner-container input.error { border-color: #dc3545; background-color: #fff5f5; }
     .input-inner-container input.valid { border-color: #28a745; background-color: #f5fff5; }
-    .error-message { color: #dc3545; font-size: 11px; margin-top: 5px; display: none; }
-    .hint-text { color: #666; font-size: 11px; margin-top: 5px; }
+    .error-message { color: #dc3545; font-size: 10.5px; margin-top: 4px; display: none; }
+    .hint-text { color: #666; font-size: 10.5px; margin-top: 4px; }
     .btn-submit {
       display: block; width: 100%; background-color: #005082; color: #FFFFFF; border: none;
-      padding: 12px; border-radius: 6px; font-size: 15px; font-weight: bold; cursor: pointer;
-      margin-top: 14px;
+      padding: 11px; border-radius: 6px; font-size: 14.5px; font-weight: bold; cursor: pointer;
+      margin-top: 12px;
     }
     .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
-    .divider-line { border: none; border-top: 1px solid #CCCCCC; margin-top: 18px; }
-    .custom-texts { margin-top: 10px; display: flex; flex-direction: column; gap: 3px; text-align: center; }
-    .custom-texts p { color: #00A8E8; font-size: 11px; }
-    .promo-box { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 16px; }
+    .divider-line { border: none; border-top: 1px solid #CCCCCC; margin-top: 14px; }
+    .custom-texts { margin-top: 8px; display: flex; flex-direction: column; gap: 2px; text-align: center; }
+    .custom-texts p { color: #00A8E8; font-size: 10.5px; }
+    .promo-box { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 12px; }
     .promo-image-container { width: 100%; overflow: hidden; border-radius: 8px; background-color: #f0f0f0; }
-    .promo-image { width: 100%; height: auto; max-height: 150px; display: block; border-radius: 8px; object-fit: contain; transition: opacity .5s; }
-    .sello-image { width: 52px; height: auto; opacity: 0.8; }
+    .promo-image { width: 100%; height: auto; max-height: 118px; display: block; border-radius: 8px; object-fit: contain; transition: opacity .5s; }
+    .sello-image { width: 42px; height: auto; opacity: 0.8; }
   </style>
 </head>
 <body>
@@ -97,7 +97,7 @@
         <div class="form-group">
           <div class="input-wrapper">
             <div class="icon-left">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#005082" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#005082" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2" fill="none"></rect>
                 <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
               </svg>
@@ -136,12 +136,12 @@
 </div></div>
 
   <script>
-    /* ===== AUTO-ESCALADO: lienzo fijo que llena el marco ===== */
+    /* ===== AUTO-ESCALADO: lienzo compacto que llena el marco ===== */
     (function () {
       var stage = document.getElementById('stage');
       var last = 0;
       function ajustar() {
-        var s = Math.min(window.innerWidth / 390, window.innerHeight / 780, 1.6);
+        var s = Math.min(window.innerWidth / 320, window.innerHeight / 600, 1.9);
         if (Math.abs(s - last) > 0.002) { stage.style.transform = 'scale(' + s + ')'; last = s; }
       }
       window.addEventListener('resize', ajustar);
